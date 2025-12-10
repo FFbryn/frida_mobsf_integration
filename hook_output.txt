@@ -1,0 +1,586 @@
+     ____
+    / _  |   Frida 17.5.1 - A world-class dynamic instrumentation toolkit
+   | (_| |
+    > _  |   Commands:
+   /_/ |_|       help      -> Displays the help system
+   . . . .       object?   -> Display information about 'object'
+   . . . .       exit/quit -> Exit
+   . . . .
+   . . . .   More info at https://frida.re/docs/home/
+   . . . .
+   . . . .   Connected to 127.0.0.1:27042 (id=socket@127.0.0.1:27042)
+Spawning `org.fdroid.fdroid`...
+Spawned `org.fdroid.fdroid`. Resuming main thread!
+[Remote::org.fdroid.fdroid ]-> message: {'type': 'send', 'payload': '[!] MainActivity tidak ditemukan: Error: java.lang.ClassNotFoundException: Didn\'t find class "org.fdroid.fdroid.MainActivity" on path: DexPathList[[zip file "/data/app/~~LzNx2FU3TFOGx3qqXZLXuQ==/org.fdroid.fdroid-PV7OGbi-pcgHiutynJ-_jQ==/base.apk"],nativeLibraryDirectories=[/data/app/~~LzNx2FU3TFOGx3qqXZLXuQ==/org.fdroid.fdroid-PV7OGbi-pcgHiutynJ-_jQ==/lib/x86_64, /data/app/~~LzNx2FU3TFOGx3qqXZLXuQ==/org.fdroid.fdroid-PV7OGbi-pcgHiutynJ-_jQ==/base.apk!/lib/x86_64, /system/lib64, /system_ext/lib64]]'} data: None
+message: {'type': 'send', 'payload': '[+] Hook Log.d berhasil'} data: None
+message: {'type': 'send', 'payload': '[+] Hook String.toString berhasil'} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String]  '} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String] com.dreamgames.royalmatch'} data: None
+message: {'type': 'send', 'payload': '[String] com.dts.freefiremax'} data: None
+message: {'type': 'send', 'payload': '[String] com.dxx.firenow'} data: None
+message: {'type': 'send', 'payload': '[String] com.gramgames.mergedragons'} data: None
+message: {'type': 'send', 'payload': '[String] com.ludo.king'} data: None
+message: {'type': 'send', 'payload': '[String] com.mojang.minecraftpe'} data: None
+message: {'type': 'send', 'payload': '[String] com.my.defense'} data: None
+message: {'type': 'send', 'payload': '[String] com.nintendo.zaka'} data: None
+message: {'type': 'send', 'payload': '[String] com.os.airforce'} data: None
+message: {'type': 'send', 'payload': '[String] com.playrix.fishdomdd.gplay'} data: None
+message: {'type': 'send', 'payload': '[String] io.teslatech.callbreak'} data: None
+message: {'type': 'send', 'payload': '[String] jp.konami.prospia'} data: None
+message: {'type': 'send', 'payload': '[String] net.peakgames.toonblast'} data: None
+message: {'type': 'send', 'payload': '[String] res/8G.xml'} data: None
+message: {'type': 'send', 'payload': '[String] network-security-config'} data: None
+message: {'type': 'send', 'payload': '[String] base-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] trust-anchors'} data: None
+message: {'type': 'send', 'payload': '[String] certificates'} data: None
+message: {'type': 'send', 'payload': '[String] system'} data: None
+message: {'type': 'send', 'payload': '[String] certificates'} data: None
+message: {'type': 'send', 'payload': '[String] user'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] amazonaws.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] f-droid.org'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] github.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] githubusercontent.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] github.io'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] gitlab.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] gitlab.io'} data: None
+message: {'type': 'send', 'payload': '[String] res/8G.xml'} data: None
+message: {'type': 'send', 'payload': '[String] network-security-config'} data: None
+message: {'type': 'send', 'payload': '[String] base-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] trust-anchors'} data: None
+message: {'type': 'send', 'payload': '[String] certificates'} data: None
+message: {'type': 'send', 'payload': '[String] system'} data: None
+message: {'type': 'send', 'payload': '[String] certificates'} data: None
+message: {'type': 'send', 'payload': '[String] user'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] amazonaws.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] f-droid.org'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] github.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] githubusercontent.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] github.io'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] gitlab.com'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] domain-config'} data: None
+message: {'type': 'send', 'payload': '[String] cleartextTrafficPermitted'} data: None
+message: {'type': 'send', 'payload': '[String] domain'} data: None
+message: {'type': 'send', 'payload': '[String] gitlab.io'} data: None
+message: {'type': 'send', 'payload': '[String] 0.0.0.0/32'} data: None
+message: {'type': 'send', 'payload': '[String] res/DZ.xml'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] pref_about'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] intent'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.MAIN'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.installed.InstalledAppsActivity'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] intent'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.MAIN'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.repos.ManageReposActivity'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] installHistory'} data: None
+message: {'type': 'send', 'payload': '[String] intent'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.MAIN'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.InstallHistoryActivity'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.LiveSeekBarPreference'} data: None
+message: {'type': 'send', 'payload': '[String] overWifi'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.LiveSeekBarPreference'} data: None
+message: {'type': 'send', 'payload': '[String] overData'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] updateAutoDownload'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.LiveSeekBarPreference'} data: None
+message: {'type': 'send', 'payload': '[String] updateIntervalSeekBarPosition'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] updateNotify'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] pref_category_display'} data: None
+message: {'type': 'send', 'payload': '[String] ListPreference'} data: None
+message: {'type': 'send', 'payload': '[String] language'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] ListPreference'} data: None
+message: {'type': 'send', 'payload': '[String] theme'} data: None
+message: {'type': 'send', 'payload': '[String] followSystem'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] usePureBlackDarkTheme'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] pref_category_appcompatibility'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] incompatibleVersions'} data: None
+message: {'type': 'send', 'payload': '[String] MultiSelectListPreference'} data: None
+message: {'type': 'send', 'payload': '[String] showAntiFeatures'} data: None
+message: {'type': 'send', 'payload': '[String] Ads'} data: None
+message: {'type': 'send', 'payload': '[String] Tracking'} data: None
+message: {'type': 'send', 'payload': '[String] NonFreeAdd'} data: None
+message: {'type': 'send', 'payload': '[String] NonFreeNet'} data: None
+message: {'type': 'send', 'payload': '[String] TetheredNet'} data: None
+message: {'type': 'send', 'payload': '[String] NonFreeDep'} data: None
+message: {'type': 'send', 'payload': '[String] UpstreamNonFree'} data: None
+message: {'type': 'send', 'payload': '[String] NonFreeAssets'} data: None
+message: {'type': 'send', 'payload': '[String] DisabledAlgorithm'} data: None
+message: {'type': 'send', 'payload': '[String] KnownVuln'} data: None
+message: {'type': 'send', 'payload': '[String] NoSourceSince'} data: None
+message: {'type': 'send', 'payload': '[String] _anti_others_'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] ignoreTouchscreen'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] EditTextPreference'} data: None
+message: {'type': 'send', 'payload': '[String] localRepoName'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] scanRemovableStorage'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] ipfsGateways'} data: None
+message: {'type': 'send', 'payload': '[String] intent'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.MAIN'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.views.IpfsGatewaySettingsActivity'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] useTor'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] enableProxy'} data: None
+message: {'type': 'send', 'payload': '[String] EditTextPreference'} data: None
+message: {'type': 'send', 'payload': '[String] proxyHost'} data: None
+message: {'type': 'send', 'payload': '[String] enableProxy'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] EditTextPreference'} data: None
+message: {'type': 'send', 'payload': '[String] proxyPort'} data: None
+message: {'type': 'send', 'payload': '[String] enableProxy'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] pref_category_privacy'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] promptToSendCrashReports'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] preventScreenshots'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] preferForeign'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] useDnsCache'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] hideOnLongPressSearch'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceScreen'} data: None
+message: {'type': 'send', 'payload': '[String] intent'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.MAIN'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.panic.PanicPreferencesActivity'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] pref_category_other'} data: None
+message: {'type': 'send', 'payload': '[String] ListPreference'} data: None
+message: {'type': 'send', 'payload': '[String] keepCacheFor'} data: None
+message: {'type': 'send', 'payload': '[String] 86400000'} data: None
+message: {'type': 'send', 'payload': '[String] OK'} data: None
+message: {'type': 'send', 'payload': '[String] Cancel'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] PreferenceCategory'} data: None
+message: {'type': 'send', 'payload': '[String] pref_category_expert'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] unstableUpdates'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] keepInstallHistory'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] sendToFdroidMetrics'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] hideAllNotifications'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] sendVersionAndUUIDToServers'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] forceOldIndex'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] forceOldInstaller'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] SwitchPreferenceCompat'} data: None
+message: {'type': 'send', 'payload': '[String] privilegedInstaller'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] Preference'} data: None
+message: {'type': 'send', 'payload': '[String] debugLog'} data: None
+message: {'type': 'send', 'payload': '[String] expert'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] 1.23.1'} data: None
+message: {'type': 'send', 'payload': '[String] F-Droid has crashed'} data: None
+message: {'type': 'send', 'payload': '[String] An unexpected error occurred forcing the app to stop. Would you like to e-mail the details to help fix the issue?'} data: None
+message: {'type': 'send', 'payload': '[String] You can add extra information and comments here:'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] -'} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[String] @'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-PackageManagerHelper : Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-Schedulers : Created SystemJobScheduler and enabled SystemJobService'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-ForceStopRunnable : The default process name was not specified.'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-ForceStopRunnable : Performing cleanup operations.'} data: None
+message: {'type': 'send', 'payload': '[String] org'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] work'} data: None
+message: {'type': 'send', 'payload': '[String] CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] Installations'} data: None
+message: {'type': 'send', 'payload': '[String] Displays app installation notifications.'} data: None
+message: {'type': 'send', 'payload': '[String] Swaps'} data: None
+message: {'type': 'send', 'payload': '[String] Displays P2P app swapping notifications.'} data: None
+message: {'type': 'send', 'payload': '[String] Updates'} data: None
+message: {'type': 'send', 'payload': '[String] Displays app and repository update notifications.'} data: None
+message: {'type': 'send', 'payload': '[String] Installations'} data: None
+message: {'type': 'send', 'payload': '[String] Swaps'} data: None
+message: {'type': 'send', 'payload': '[String] Updates'} data: None
+message: {'type': 'send', 'payload': '[String] NORMAL'} data: None
+message: {'type': 'send', 'payload': '[String] NORMAL'} data: None
+message: {'type': 'send', 'payload': '[String] org'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] work'} data: None
+message: {'type': 'send', 'payload': '[String] RepoUpdateWorker'} data: None
+message: {'type': 'send', 'payload': '[String] org'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] nearby'} data: None
+message: {'type': 'send', 'payload': '[String] WifiStateChangeService'} data: None
+message: {'type': 'send', 'payload': '[String] 1-THIS MEANS NO APP IS GRANTED ACCESS!'} data: None
+message: {'type': 'send', 'payload': '[String] 1-THIS MEANS NO APP IS GRANTED ACCESS!'} data: None
+message: {'type': 'send', 'payload': '[String] NORMAL'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-SystemJobScheduler : Reconciling jobs'} data: None
+message: {'type': 'send', 'payload': '[String] 2952a997-bd60-4d08-ab6f-39cea96f8fb0'} data: None
+message: {'type': 'send', 'payload': '[String] 5b7b4db9-2158-4b45-9f2d-2b0b634ff4e9'} data: None
+message: {'type': 'send', 'payload': '[String] 654ac2ed-e742-4137-a243-1ad1f222a8f1'} data: None
+message: {'type': 'send', 'payload': '[String] 97444662-3c03-414f-a6d2-483b6815bee0'} data: None
+message: {'type': 'send', 'payload': '[String] 9bdca40c-2c74-487f-9fc2-bbe667d45ffb'} data: None
+message: {'type': 'send', 'payload': '[String] a42fbc64-00d7-422e-9ea5-e9f3d950a9c7'} data: None
+message: {'type': 'send', 'payload': '[String] bef1737a-97a6-4594-934e-44bcb4e92df0'} data: None
+message: {'type': 'send', 'payload': '[String] bf1f9500-fb90-44c1-b7d5-8cb6e273e9d0'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] cae1b52a-d0d7-4ed7-bb3c-32108423a129'} data: None
+message: {'type': 'send', 'payload': '[String] d3f95fa0-7fe7-401f-a531-d45141b284e6'} data: None
+message: {'type': 'send', 'payload': '[String] f4096af1-99af-4f75-b014-41f1f8478c3e'} data: None
+message: {'type': 'send', 'payload': '[String] reschedule_needed'} data: None
+message: {'type': 'send', 'payload': '[String] last_force_stop_ms'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-ForceStopRunnable : Application was force-stopped, rescheduling.'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] 4e8d76fe-b756-4b63-8246-84f91ebd9ca8'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] next_job_scheduler_id'} data: None
+message: {'type': 'send', 'payload': '[String] next_job_scheduler_id'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] |'} data: None
+message: {'type': 'send', 'payload': '[String] \n'} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String]  TO '} data: None
+message: {'type': 'send', 'payload': '[String]  TO '} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo.validateTraceTag(JobInfo.java:2554)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo$Builder.setTraceTag(JobInfo.java:2232)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter$$ExternalSyntheticApiModelOutline7.m(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter.convert(SystemJobInfoConverter.java:146)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.scheduleInternal(SystemJobScheduler.java:192)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.schedule(SystemJobScheduler.java:143)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.Schedulers.schedule(Schedulers.java:133)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.lambda$rescheduleEligibleWork$0(WorkManagerImpl.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.$r8$lambda$Wf3V6NEp-TzV_1f6Vedbhp5FiGA(WorkManagerImpl.java:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl$$ExternalSyntheticLambda0.invoke(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.TracerKt.traced(Tracer.kt:58)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.rescheduleEligibleWork(WorkManagerImpl.java:637)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.forceStopRunnable(ForceStopRunnable.java:262)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.run(ForceStopRunnable.java:136)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.lang.Thread.run(Thread.java:1119)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo.validateTraceTag(JobInfo.java:2554)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo$Builder.setTraceTag(JobInfo.java:2232)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter$$ExternalSyntheticApiModelOutline7.m(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter.convert(SystemJobInfoConverter.java:146)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.scheduleInternal(SystemJobScheduler.java:192)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.schedule(SystemJobScheduler.java:143)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.Schedulers.schedule(Schedulers.java:133)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.lambda$rescheduleEligibleWork$0(WorkManagerImpl.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.$r8$lambda$Wf3V6NEp-TzV_1f6Vedbhp5FiGA(WorkManagerImpl.java:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl$$ExternalSyntheticLambda0.invoke(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.TracerKt.traced(Tracer.kt:58)'} data: None
+message: {'type': 'send', 'payload': '[String] CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] android.intent.action.BOOT_COMPLETED'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] org'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] fdroid'} data: None
+message: {'type': 'send', 'payload': '[String] work'} data: None
+message: {'type': 'send', 'payload': '[String] 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.rescheduleEligibleWork(WorkManagerImpl.java:637)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.forceStopRunnable(ForceStopRunnable.java:262)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.run(ForceStopRunnable.java:136)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.lang.Thread.run(Thread.java:1119)'} data: None
+message: {'type': 'send', 'payload': '[String] RepoUpdateWorker'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-Processor : Processor cancelling 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-Processor : WorkerWrapper could not be found for 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo.validateTraceTag(JobInfo.java:2554)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat android.app.job.JobInfo$Builder.setTraceTag(JobInfo.java:2232)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter$$ExternalSyntheticApiModelOutline7.m(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobInfoConverter.convert(SystemJobInfoConverter.java:146)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.scheduleInternal(SystemJobScheduler.java:192)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.background.systemjob.SystemJobScheduler.schedule(SystemJobScheduler.java:143)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.Schedulers.schedule(Schedulers.java:133)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.lambda$rescheduleEligibleWork$0(WorkManagerImpl.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.$r8$lambda$Wf3V6NEp-TzV_1f6Vedbhp5FiGA(WorkManagerImpl.java:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl$$ExternalSyntheticLambda0.invoke(R8$$SyntheticClass:0)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.TracerKt.traced(Tracer.kt:58)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.WorkManagerImpl.rescheduleEligibleWork(WorkManagerImpl.java:637)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.forceStopRunnable(ForceStopRunnable.java:262)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.ForceStopRunnable.run(ForceStopRunnable.java:136)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)'} data: None
+message: {'type': 'send', 'payload': '[String] \tat java.lang.Thread.run(Thread.java:1119)'} data: None
+message: {'type': 'send', 'payload': '[LOG] AppCompatDelegate : Checking for metadata for AppLocalesMetadataHolderService : Service not found'} data: None
+message: {'type': 'send', 'payload': '[String] res/interpolator/linear_out_slow_in.xml'} data: None
+message: {'type': 'send', 'payload': '[String] pathInterpolator'} data: None
+message: {'type': 'send', 'payload': '[String] res/interpolator/fast_out_linear_in.xml'} data: None
+message: {'type': 'send', 'payload': '[String] pathInterpolator'} data: None
+message: {'type': 'send', 'payload': '[String] res/color/system_bar_background_semi_transparent.xml'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String] java.lang.IllegalArgumentException: Trace tag cannot contain |, \\n, or \\0\n\tat android.app.job.JobInfo.validateTraceTag(JobInfo.java:2554)\n\tat android.app.job.JobInfo$Builder.setTraceTag(JobInfo.java:2232)\n\tat androidx.work.impl.background.systemjob.SystemJobInfoConverter$$ExternalSyntheticApiModelOutline7.m(R8$$SyntheticClass:0)\n\tat androidx.work.impl.background.systemjob.SystemJobInfoConverter.convert(SystemJobInfoConverter.java:146)\n\tat androidx.work.impl.background.systemjob.SystemJobScheduler.scheduleInternal(SystemJobScheduler.java:192)\n\tat androidx.work.impl.background.systemjob.SystemJobScheduler.schedule(SystemJobScheduler.java:143)\n\tat androidx.work.impl.Schedulers.schedule(Schedulers.java:133)\n\tat androidx.work.impl.WorkManagerImpl.lambda$rescheduleEligibleWork$0(WorkManagerImpl.java:651)\n\tat androidx.work.impl.WorkManagerImpl.$r8$lambda$Wf3V6NEp-TzV_1f6Vedbhp5FiGA(WorkManagerImpl.java:0)\n\tat androidx.work.impl.WorkManagerImpl$$ExternalSyntheticLambda0.invoke(R8$$SyntheticClass:0)\n\tat androidx.work.TracerKt.traced(Tracer.kt:58)\n\tat androidx.work.impl.WorkManagerImpl.rescheduleEligibleWork(WorkManagerImpl.java:637)\n\tat androidx.work.impl.utils.ForceStopRunnable.forceStopRunnable(ForceStopRunnable.java:262)\n\tat androidx.work.impl.utils.ForceStopRunnable.run(ForceStopRunnable.java:136)\n\tat androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)\n\tat java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)\n\tat java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)\n\tat java.lang.Thread.run(Thread.java:1119)\n'} data: None
+message: {'type': 'send', 'payload': '[String] 71e0972a'} data: None
+message: {'type': 'send', 'payload': '[String] 2025-12-10T15:49:58.790+07:00'} data: None
+message: {'type': 'send', 'payload': '[String] 1.23.1'} data: None
+message: {'type': 'send', 'payload': '[String] a5c7c209-1f26-49c3-a530-d9de8aae3415'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid'} data: None
+message: {'type': 'send', 'payload': '[LOG] DesktopModeFlags : Toggle override initialized to: OVERRIDE_UNSET'} data: None
+message: {'type': 'send', 'payload': '[String] res/layout/screen_simple.xml'} data: None
+message: {'type': 'send', 'payload': '[String] LinearLayout'} data: None
+message: {'type': 'send', 'payload': '[String] sdk_gphone64_x86_64'} data: None
+message: {'type': 'send', 'payload': '[String] 16'} data: None
+message: {'type': 'send', 'payload': '[LOG] WM-GreedyScheduler : Cancelling work ID 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] ViewStub'} data: None
+message: {'type': 'send', 'payload': '[String] google'} data: None
+message: {'type': 'send', 'payload': '[String] sdk_gphone64_x86_64'} data: None
+message: {'type': 'send', 'payload': '[String] FLAG_SUPPORTS_PROTECTED_BUFFERS+FLAG_SECURE'} data: None
+message: {'type': 'send', 'payload': '[String] FrameLayout'} data: None
+message: {'type': 'send', 'payload': '[String] res/transition/fade.xml'} data: None
+message: {'type': 'send', 'payload': '[String] x2.75'} data: None
+message: {'type': 'send', 'payload': '[String] x2.75'} data: None
+message: {'type': 'send', 'payload': '[String] fade'} data: None
+message: {'type': 'send', 'payload': '[String] 4af966dd-8581-4872-946f-6cc1f8c49de4'} data: None
+message: {'type': 'send', 'payload': '[String] res/transition/move.xml'} data: None
+message: {'type': 'send', 'payload': '[String] Built-in Screen'} data: None
+message: {'type': 'send', 'payload': '[String] transitionSet'} data: None
+message: {'type': 'send', 'payload': '[String] changeBounds'} data: None
+message: {'type': 'send', 'payload': '[String] changeTransform'} data: None
+message: {'type': 'send', 'payload': '[String] changeClipBounds'} data: None
+message: {'type': 'send', 'payload': '[String] changeImageTransform'} data: None
+message: {'type': 'send', 'payload': '[String] res/transition/move.xml'} data: None
+message: {'type': 'send', 'payload': '[String] transitionSet'} data: None
+message: {'type': 'send', 'payload': '[String] changeBounds'} data: None
+message: {'type': 'send', 'payload': '[String] changeTransform'} data: None
+message: {'type': 'send', 'payload': '[String] changeClipBounds'} data: None
+message: {'type': 'send', 'payload': '[String] changeImageTransform'} data: None
+message: {'type': 'send', 'payload': '[String] ROTATION_0'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.work.CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] androidx.work.OverwritingInputMerger'} data: None
+message: {'type': 'send', 'payload': '[String] CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] org.fdroid.fdroid.work.CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] CleanCacheWorker'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] res/hq.xml'} data: None
+message: {'type': 'send', 'payload': '[String] vector'} data: None
+message: {'type': 'send', 'payload': '[String] vector'} data: None
+message: {'type': 'send', 'payload': '[String] path'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] M20,11L7.8,11l5.6,-5.6L12,4l-8,8l8,8l1.4,-1.4L7.8,13L20,13L20,11z'} data: None
+message: {'type': 'send', 'payload': '[String] path'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] res/RH.xml'} data: None
+message: {'type': 'send', 'payload': '[String] androidx.appcompat.widget.FitWindowsLinearLayout'} data: None
+message: {'type': 'send', 'payload': '[String] com.google.android.material.theme.MaterialComponentsViewInflater'} data: None
+message: {'type': 'send', 'payload': '[String] androidx.appcompat.widget.ViewStubCompat'} data: None
+message: {'type': 'send', 'payload': '[String] include'} data: None
+message: {'type': 'send', 'payload': '[String] res/rY.xml'} data: None
+message: {'type': 'send', 'payload': '[String] merge'} data: None
+message: {'type': 'send', 'payload': '[String] androidx.appcompat.widget.ContentFrameLayout'} data: None
+message: {'type': 'send', 'payload': '[String] next_job_scheduler_id'} data: None
+message: {'type': 'send', 'payload': '[String] next_job_scheduler_id'} data: None
+message: {'type': 'send', 'payload': '[String] 072a1d79-1692-495a-a617-9a2ee84d3502'} data: None
+message: {'type': 'send', 'payload': '[String] res/v9.xml'} data: None
+message: {'type': 'send', 'payload': '[String] RelativeLayout'} data: None
+message: {'type': 'send', 'payload': '[String] com.google.android.material.bottomnavigation.BottomNavigationView'} data: None
+message: {'type': 'send', 'payload': '[String] res/color/m3_default_color_secondary_text.xml'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] |'} data: None
+message: {'type': 'send', 'payload': '[String] \n'} data: None
+message: {'type': 'send', 'payload': '[String] '} data: None
+message: {'type': 'send', 'payload': '[String]  TO '} data: None
+message: {'type': 'send', 'payload': '[String]  TO '} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] cubic-bezier(0.2, 0, 0, 1)'} data: None
+message: {'type': 'send', 'payload': '[String] res/color/m3_navigation_bar_item_with_indicator_icon_tint.xml'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] res/color/m3_navigation_bar_item_with_indicator_label_tint.xml'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] res/color/m3_navigation_bar_ripple_color_selector.xml'} data: None
+message: {'type': 'send', 'payload': '[String] selector'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] res/dG.xml'} data: None
+message: {'type': 'send', 'payload': '[String] menu'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] item'} data: None
+message: {'type': 'send', 'payload': '[String] menu'} data: None
+message: {'type': 'send', 'payload': '[String] res/k0.xml'} data: None
+message: {'type': 'send', 'payload': '[String] autoUpdate'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+message: {'type': 'send', 'payload': '[String] c972ed4b-f784-4352-8a43-194a9149df36'} data: None
+Process crashed: java.lang.IllegalArgumentException: Trace tag cannot contain |, \n, or \0
+
+***
+FATAL EXCEPTION: WM.task-1
+Process: org.fdroid.fdroid, PID: 10181
+java.lang.IllegalArgumentException: Trace tag cannot contain |, \n, or \0
+	at android.app.job.JobInfo.validateTraceTag(JobInfo.java:2554)
+	at android.app.job.JobInfo$Builder.setTraceTag(JobInfo.java:2232)
+	at androidx.work.impl.background.systemjob.SystemJobInfoConverter$$ExternalSyntheticApiModelOutline7.m(R8$$SyntheticClass:0)
+	at androidx.work.impl.background.systemjob.SystemJobInfoConverter.convert(SystemJobInfoConverter.java:146)
+	at androidx.work.impl.background.systemjob.SystemJobScheduler.scheduleInternal(SystemJobScheduler.java:192)
+	at androidx.work.impl.background.systemjob.SystemJobScheduler.schedule(SystemJobScheduler.java:143)
+	at androidx.work.impl.Schedulers.schedule(Schedulers.java:133)
+	at androidx.work.impl.WorkManagerImpl.lambda$rescheduleEligibleWork$0(WorkManagerImpl.java:651)
+	at androidx.work.impl.WorkManagerImpl.$r8$lambda$Wf3V6NEp-TzV_1f6Vedbhp5FiGA(WorkManagerImpl.java:0)
+	at androidx.work.impl.WorkManagerImpl$$ExternalSyntheticLambda0.invoke(R8$$SyntheticClass:0)
+	at androidx.work.TracerKt.traced(Tracer.kt:58)
+	at androidx.work.impl.WorkManagerImpl.rescheduleEligibleWork(WorkManagerImpl.java:637)
+	at androidx.work.impl.utils.ForceStopRunnable.forceStopRunnable(ForceStopRunnable.java:262)
+	at androidx.work.impl.utils.ForceStopRunnable.run(ForceStopRunnable.java:136)
+	at androidx.work.impl.utils.SerialExecutorImpl$Task.run(SerialExecutorImpl.java:96)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1156)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:651)
+	at java.lang.Thread.run(Thread.java:1119)
+***
+
+Thank you for using Frida!
